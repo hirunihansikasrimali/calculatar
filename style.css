@@ -59,7 +59,9 @@ body {
     cursor: pointer;
 } */
 
-button{}
+button{
+    
+}
 
 button:hover {
     background-color: #444;
