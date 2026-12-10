@@ -67,6 +67,7 @@ button{
     background-color: #292929;
     color: white;
     cursor: pointer;
+    width: 100%;
 }
 
 button{
