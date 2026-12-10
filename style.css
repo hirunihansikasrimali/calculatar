@@ -66,6 +66,7 @@ button{
     border-radius: 8px;
     background-color: #292929;
     color: white;
+    cursor: pointer;
 }
 
 button{
