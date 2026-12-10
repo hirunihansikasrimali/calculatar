@@ -62,6 +62,7 @@ body {
 button{
     height: 60px;
     font-size: 22px;
+    border: 1px solid #444;
 }
 
 button{
