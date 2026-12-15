@@ -24,6 +24,7 @@ body {
 body{
     min-height:auto;
     display: flex;
+    justify-content: center;
 }
 
 .calculator {
