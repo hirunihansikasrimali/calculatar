@@ -31,7 +31,9 @@ body {
     width: 100%;
 } */
 
-
+h3{
+    cololr: #838282;
+}
 
 .calculator {
     width: 320px;
